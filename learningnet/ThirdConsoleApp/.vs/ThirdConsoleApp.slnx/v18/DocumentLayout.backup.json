@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\learningnet\\ThirdConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBADFB2-3CF4-D4FF-2F00-CB2969A4A11E}|ThirdConsoleApp\\ThirdConsoleApp.csproj|c:\\learningnet\\thirdconsoleapp\\thirdconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5CBADFB2-3CF4-D4FF-2F00-CB2969A4A11E}|ThirdConsoleApp\\ThirdConsoleApp.csproj|solutionrelative:thirdconsoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5CBADFB2-3CF4-D4FF-2F00-CB2969A4A11E}|ThirdConsoleApp\\ThirdConsoleApp.csproj|c:\\learningnet\\thirdconsoleapp\\thirdconsoleapp\\thirdconsoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5CBADFB2-3CF4-D4FF-2F00-CB2969A4A11E}|ThirdConsoleApp\\ThirdConsoleApp.csproj|solutionrelative:thirdconsoleapp\\thirdconsoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ThirdConsoleApp",
+              "DocumentMoniker": "C:\\learningnet\\ThirdConsoleApp\\ThirdConsoleApp\\ThirdConsoleApp.csproj",
+              "RelativeDocumentMoniker": "ThirdConsoleApp\\ThirdConsoleApp.csproj",
+              "ToolTip": "C:\\learningnet\\ThirdConsoleApp\\ThirdConsoleApp\\ThirdConsoleApp.csproj",
+              "RelativeToolTip": "ThirdConsoleApp\\ThirdConsoleApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-17T08:30:42.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\learningnet\\ThirdConsoleApp\\ThirdConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ThirdConsoleApp\\Program.cs",
+              "ToolTip": "C:\\learningnet\\ThirdConsoleApp\\ThirdConsoleApp\\Program.cs",
+              "RelativeToolTip": "ThirdConsoleApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T13:03:20.013Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

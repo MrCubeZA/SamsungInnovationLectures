@@ -1,0 +1,14 @@
+C:\learningnet\PalindromeAppSln\PalindromeApp\bin\Debug\net10.0\PalindromeApp.exe
+C:\learningnet\PalindromeAppSln\PalindromeApp\bin\Debug\net10.0\PalindromeApp.deps.json
+C:\learningnet\PalindromeAppSln\PalindromeApp\bin\Debug\net10.0\PalindromeApp.runtimeconfig.json
+C:\learningnet\PalindromeAppSln\PalindromeApp\bin\Debug\net10.0\PalindromeApp.dll
+C:\learningnet\PalindromeAppSln\PalindromeApp\bin\Debug\net10.0\PalindromeApp.pdb
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\PalindromeApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\PalindromeApp.AssemblyInfoInputs.cache
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\PalindromeApp.AssemblyInfo.cs
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\PalindromeApp.csproj.CoreCompileInputs.cache
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\PalindromeApp.dll
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\refint\PalindromeApp.dll
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\PalindromeApp.pdb
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\PalindromeApp.genruntimeconfig.cache
+C:\learningnet\PalindromeAppSln\PalindromeApp\obj\Debug\net10.0\ref\PalindromeApp.dll

@@ -1,0 +1,14 @@
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\ThirdConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\ThirdConsoleApp.AssemblyInfoInputs.cache
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\ThirdConsoleApp.AssemblyInfo.cs
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\ThirdConsoleApp.csproj.CoreCompileInputs.cache
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\bin\Debug\net10.0\ThirdConsoleApp.exe
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\bin\Debug\net10.0\ThirdConsoleApp.deps.json
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\bin\Debug\net10.0\ThirdConsoleApp.runtimeconfig.json
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\bin\Debug\net10.0\ThirdConsoleApp.dll
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\bin\Debug\net10.0\ThirdConsoleApp.pdb
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\ThirdConsoleApp.dll
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\refint\ThirdConsoleApp.dll
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\ThirdConsoleApp.pdb
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\ThirdConsoleApp.genruntimeconfig.cache
+C:\learningnet\ThirdConsoleApp\ThirdConsoleApp\obj\Debug\net10.0\ref\ThirdConsoleApp.dll

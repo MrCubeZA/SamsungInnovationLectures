@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "alvsTHh2qvM=",
+  "success": true,
+  "projectFilePath": "C:\\learningnet\\firstwebapp\\firstwebapp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\TimothyC6\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
